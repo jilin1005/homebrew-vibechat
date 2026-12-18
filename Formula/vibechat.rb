@@ -1,36 +1,36 @@
 class Vibechat < Formula
   desc "Native terminal chat with rooms, mentions and message search"
   homepage "https://linhanping.com/"
-  version "0.1.0-dev.4"
+  version "0.2.0"
 
   on_macos do
     on_arm do
-      url "https://linhanping.com/vc/downloads/0.1.0-dev.4/vc-darwin-arm64", using: :nounzip
-      sha256 "2f636c11bf69f4a2a81783d58810c44356752fe045e9e9137ed84972ca23920b"
+      url "https://linhanping.com/vc/downloads/0.2.0/vc-darwin-arm64", using: :nounzip
+      sha256 "df67825f516a122ed3bfc3aa7b3bf2cca714bcbf7fe8cc33730ef20948ef99e3"
     end
     on_intel do
-      url "https://linhanping.com/vc/downloads/0.1.0-dev.4/vc-darwin-amd64", using: :nounzip
-      sha256 "22aa4556407fe47d567d55d94738225c0c2ffd532be524ec6917337107087b14"
+      url "https://linhanping.com/vc/downloads/0.2.0/vc-darwin-amd64", using: :nounzip
+      sha256 "d5343f28d31141777bd8fa3bf25fd72fb94a5b0b3dafafccf141a698f5b6d17b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://linhanping.com/vc/downloads/0.1.0-dev.4/vc-linux-arm64", using: :nounzip
-      sha256 "5afdd2c3d4b32b0199a38b3985351fbffdca0e74919b5b582063b0ce2fc52ae2"
+      url "https://linhanping.com/vc/downloads/0.2.0/vc-linux-arm64", using: :nounzip
+      sha256 "b65b78cc9b31e0421e86f9bd8b0adce6ac7504d2b5399adc102cba93a0132a71"
     end
     on_intel do
-      url "https://linhanping.com/vc/downloads/0.1.0-dev.4/vc-linux-amd64", using: :nounzip
-      sha256 "2c1949c307786158cf057ffd9bf7ef645053cbe6f40e049294d042daa1b1a437"
+      url "https://linhanping.com/vc/downloads/0.2.0/vc-linux-amd64", using: :nounzip
+      sha256 "2e4e6816d230b1df2dc102d30699969644a6bb4d36f67b20082eef27929699ee"
     end
   end
 
   bottle do
-    root_url "https://github.com/jilin1005/homebrew-vibechat/releases/download/v0.1.0-dev.4"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma: "d1d9e8dbc0467cbb8cbccebcebe5bcf3a4995818d3afddd632201131ceff93e9"
-    sha256 cellar: :any_skip_relocation, sonoma: "cbccc71434db796035bf16e1e5ddd2b3d078952369483e823cfe485d95bb4787"
-    sha256 cellar: :any_skip_relocation, arm64_linux: "b460a7d4e3cf55acc1e79d0f27202be09dffb09a45b7750341d73367b5a5acf3"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "ece40ae75abab6aaa2ee19bffd3ea93247f6c1fec494850716019f7b0c418f2a"
+    root_url "https://github.com/jilin1005/homebrew-vibechat/releases/download/v0.2.0"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma: "593edbc3904519a683c9ccc22a52951f02986f07fc4562170bbda17d4f335f7f"
+    sha256 cellar: :any_skip_relocation, sonoma: "6b546e0a366e3b9894bd738ec1fffdeb27cc271154431c245bd7ace8ef52a7b9"
+    sha256 cellar: :any_skip_relocation, arm64_linux: "23358b99c67b3ed6a91989b0ed44a7296e02528e2be5ee32a4fc47bf8e486429"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "70c22cc73097fd76e6f67c5ae5cefda57b038f145545c32a977bce340acf25a7"
   end
 
   def install
